@@ -1,8 +1,6 @@
 import math
 from math import ceil
-
-from PyQt5.QtWidgets import QWidget, QApplication, QVBoxLayout, QHBoxLayout, QLineEdit, QLabel, QComboBox, \
-    QTableWidget, QPushButton, QTableWidgetItem, QMessageBox
+from PyQt5.QtWidgets import QWidget, QApplication, QVBoxLayout, QHBoxLayout, QLineEdit, QLabel, QComboBox, QTableWidget, QPushButton, QTableWidgetItem, QMessageBox
 import pymysql
 
 
